@@ -1,0 +1,40 @@
+[32mINFO    [0m tests.conftest:conftest.py:31 Starting Playwright
+[35mDEBUG   [0m asyncio:proactor_events.py:634 Using proactor: IocpProactor
+[32mINFO    [0m tests.conftest:conftest.py:44 Launching browser: chromium (headless=False, slow_mo=0ms)
+[32mINFO    [0m services.search_service:search_service.py:55 searchItemsByNameUnderPrice(query='shoes', max_price=220.0, limit=2)
+[32mINFO    [0m pages.home_page:home_page.py:37 Opening eBay home page
+[32mINFO    [0m pages.home_page:base_page.py:39 Navigating to https://www.ebay.com/?_localstpos=US&_fcid=1/
+[32mINFO    [0m pages.home_page:home_page.py:44 Searching for: 'shoes'
+[32mINFO    [0m pages.search_results_page:search_results_page.py:62 Applying max price filter: 220.0
+[32mINFO    [0m services.search_service:search_service.py:76 Scanning results page 1 (have 0/2 so far)
+[32mINFO    [0m pages.search_results_page:search_results_page.py:90 Found 60 item cards on this page
+[32mINFO    [0m pages.search_results_page:search_results_page.py:108 60 items matched price <= 220.0
+[32mINFO    [0m services.search_service:search_service.py:98 searchItemsByNameUnderPrice complete: returned 2 URLs
+[32mINFO    [0m services.cart_service:cart_service.py:41 addItemsToCart - 2 URL(s)
+[32mINFO    [0m services.cart_service:cart_service.py:45 --- Item 1/2 ---
+[32mINFO    [0m pages.product_page:product_page.py:69 Opening item page: https://www.ebay.com/itm/127797264434
+[32mINFO    [0m services.cart_service:cart_service.py:49 Title: Genuine Leather Slippers Women Soft Sole Indoor Outdoor House Shoes
+[32mINFO    [0m pages.product_page:product_page.py:93 Found 2 variant button(s)
+[32mINFO    [0m pages.product_page:product_page.py:99 Variant 0: clicking button
+[32mINFO    [0m pages.product_page:product_page.py:114 Variant 0: selected first option
+[32mINFO    [0m pages.product_page:product_page.py:99 Variant 1: clicking button
+[32mINFO    [0m pages.product_page:product_page.py:114 Variant 1: selected first option
+[32mINFO    [0m services.cart_service:cart_service.py:53 Variants chosen: {'variant_0': 'first', 'variant_1': 'first'}
+[32mINFO    [0m pages.product_page:product_page.py:138 Clicking Add to cart
+[32mINFO    [0m pages.product_page:product_page.py:155 Cart confirmation dialog appeared
+[32mINFO    [0m pages.product_page:base_page.py:67 Screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\20260505_184715_item_1_Genuine_Leather_Slippers_Women_Soft_Sole_Indoor_Ou.png
+[32mINFO    [0m services.cart_service:cart_service.py:60 Item 1 added successfully
+[32mINFO    [0m services.cart_service:cart_service.py:45 --- Item 2/2 ---
+[32mINFO    [0m pages.product_page:product_page.py:69 Opening item page: https://www.ebay.com/itm/178064614857
+[32mINFO    [0m services.cart_service:cart_service.py:49 Title: shoes S.Oliver
+[32mINFO    [0m pages.product_page:product_page.py:90 No variant buttons - item has a single configuration
+[33mWARNING [0m pages.product_page:product_page.py:135 Add-to-cart button not found - item may be unavailable
+[32mINFO    [0m pages.product_page:base_page.py:67 Screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\20260505_184724_item_2_shoes_S_Oliver.png
+[33mWARNING [0m services.cart_service:cart_service.py:62 Item 2 could not be added: https://www.ebay.com/itm/178064614857
+[32mINFO    [0m services.cart_service:cart_service.py:74 addItemsToCart complete: 1/2 added
+[32mINFO    [0m services.cart_service:cart_service.py:90 assertCartTotalNotExceeds(budget_per_item=220.0, items_count=1) - threshold=220.0
+[32mINFO    [0m pages.cart_page:cart_page.py:40 Opening cart via header cart icon
+[1m[31mERROR   [0m tests.conftest:conftest.py:113 Test failed - screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\FAILED_test_ebay_required_flow[quick_shoes].png
+[32mINFO    [0m tests.conftest:conftest.py:87 Trace saved: C:\Users\User\Documents\Projects\ebay-automation\reports\traces\test_ebay_required_flow[quick_shoes].zip
+[32mINFO    [0m tests.conftest:conftest.py:53 Closing browser
+[32mINFO    [0m tests.conftest:conftest.py:34 Playwright stopped

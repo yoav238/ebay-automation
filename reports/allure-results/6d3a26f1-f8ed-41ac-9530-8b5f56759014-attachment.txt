@@ -1,0 +1,39 @@
+2026-05-05 18:46:38 | INFO     | tests.conftest                 | Starting Playwright
+2026-05-05 18:46:39 | INFO     | tests.conftest                 | Launching browser: chromium (headless=False, slow_mo=0ms)
+2026-05-05 18:46:39 | INFO     | services.search_service        | searchItemsByNameUnderPrice(query='shoes', max_price=220.0, limit=2)
+2026-05-05 18:46:39 | INFO     | pages.home_page                | Opening eBay home page
+2026-05-05 18:46:39 | INFO     | pages.home_page                | Navigating to https://www.ebay.com/?_localstpos=US&_fcid=1/
+2026-05-05 18:46:41 | INFO     | pages.home_page                | Searching for: 'shoes'
+2026-05-05 18:46:47 | INFO     | pages.search_results_page      | Applying max price filter: 220.0
+2026-05-05 18:46:51 | INFO     | services.search_service        | Scanning results page 1 (have 0/2 so far)
+2026-05-05 18:46:51 | INFO     | pages.search_results_page      | Found 60 item cards on this page
+2026-05-05 18:47:06 | INFO     | pages.search_results_page      | 60 items matched price <= 220.0
+2026-05-05 18:47:06 | INFO     | services.search_service        | searchItemsByNameUnderPrice complete: returned 2 URLs
+2026-05-05 18:47:06 | INFO     | services.cart_service          | addItemsToCart - 2 URL(s)
+2026-05-05 18:47:06 | INFO     | services.cart_service          | --- Item 1/2 ---
+2026-05-05 18:47:06 | INFO     | pages.product_page             | Opening item page: https://www.ebay.com/itm/127797264434
+2026-05-05 18:47:08 | INFO     | services.cart_service          | Title: Genuine Leather Slippers Women Soft Sole Indoor Outdoor House Shoes
+2026-05-05 18:47:08 | INFO     | pages.product_page             | Found 2 variant button(s)
+2026-05-05 18:47:08 | INFO     | pages.product_page             | Variant 0: clicking button
+2026-05-05 18:47:10 | INFO     | pages.product_page             | Variant 0: selected first option
+2026-05-05 18:47:11 | INFO     | pages.product_page             | Variant 1: clicking button
+2026-05-05 18:47:12 | INFO     | pages.product_page             | Variant 1: selected first option
+2026-05-05 18:47:12 | INFO     | services.cart_service          | Variants chosen: {'variant_0': 'first', 'variant_1': 'first'}
+2026-05-05 18:47:12 | INFO     | pages.product_page             | Clicking Add to cart
+2026-05-05 18:47:15 | INFO     | pages.product_page             | Cart confirmation dialog appeared
+2026-05-05 18:47:16 | INFO     | pages.product_page             | Screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\20260505_184715_item_1_Genuine_Leather_Slippers_Women_Soft_Sole_Indoor_Ou.png
+2026-05-05 18:47:16 | INFO     | services.cart_service          | Item 1 added successfully
+2026-05-05 18:47:17 | INFO     | services.cart_service          | --- Item 2/2 ---
+2026-05-05 18:47:17 | INFO     | pages.product_page             | Opening item page: https://www.ebay.com/itm/178064614857
+2026-05-05 18:47:19 | INFO     | services.cart_service          | Title: shoes S.Oliver
+2026-05-05 18:47:19 | INFO     | pages.product_page             | No variant buttons - item has a single configuration
+2026-05-05 18:47:24 | WARNING  | pages.product_page             | Add-to-cart button not found - item may be unavailable
+2026-05-05 18:47:25 | INFO     | pages.product_page             | Screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\20260505_184724_item_2_shoes_S_Oliver.png
+2026-05-05 18:47:25 | WARNING  | services.cart_service          | Item 2 could not be added: https://www.ebay.com/itm/178064614857
+2026-05-05 18:47:25 | INFO     | services.cart_service          | addItemsToCart complete: 1/2 added
+2026-05-05 18:47:25 | INFO     | services.cart_service          | assertCartTotalNotExceeds(budget_per_item=220.0, items_count=1) - threshold=220.0
+2026-05-05 18:47:25 | INFO     | pages.cart_page                | Opening cart via header cart icon
+2026-05-05 18:47:32 | ERROR    | tests.conftest                 | Test failed - screenshot saved: C:\Users\User\Documents\Projects\ebay-automation\screenshots\FAILED_test_ebay_required_flow[quick_shoes].png
+2026-05-05 18:47:34 | INFO     | tests.conftest                 | Trace saved: C:\Users\User\Documents\Projects\ebay-automation\reports\traces\test_ebay_required_flow[quick_shoes].zip
+2026-05-05 18:47:34 | INFO     | tests.conftest                 | Closing browser
+2026-05-05 18:47:34 | INFO     | tests.conftest                 | Playwright stopped
