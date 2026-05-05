@@ -42,6 +42,13 @@ class CartPage(BasePage):
         cart_link.wait_for(state="visible", timeout=5000)
         cart_link.click()
         self.wait_for_load()
+        # Validation step
+        summary = self.page.locator('[data-test-id="cart-summary"]')
+        summary.wait_for(state="visible", timeout=5000)
+
+        assert summary.is_visible(), "Cart page did not load correctly"
+
+        self.log.info(f"Cart page loaded successfully: {self.page.url}")
         self.log.info(f"Cart page URL: {self.page.url}")
         return self
 
