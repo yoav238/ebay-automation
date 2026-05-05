@@ -1,0 +1,13 @@
+{
+  "scenarios": [
+    {
+      "name": "quick_shoes",
+      "description": "Minimal fast-iteration scenario",
+      "search_query": "shoes",
+      "max_item_price": 220.00,
+      "max_items": 2,
+      "max_cart_total": 500.00,
+      "currency": "USD"
+    }
+  ]
+}

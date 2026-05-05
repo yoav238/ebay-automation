@@ -1,0 +1,62 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ===== Virtual Environments =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Distribution / Build =====
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ===== Testing & Coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ===== Allure & Reports =====
+allure-results/
+allure-report/
+reports/
+screenshots/
+videos/
+traces/
+
+# ===== Environment Variables =====
+.env
+.env.local
+.env.*.local
+
+# ===== IDE: PyCharm =====
+.idea/
+*.iml
+
+# ===== IDE: VS Code =====
+.vscode/
+
+# ===== OS =====
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# ===== Playwright =====
+playwright-report/
+test-results/
+.playwright/
+
+# ===== Logs =====
+*.log
+logs/

@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "name": "iphone_under_300",
+      "description": "Search for iPhones under $300, add up to 4 to cart, verify total under $1000",
+      "search_query": "iPhone",
+      "max_item_price": 900.00,
+      "max_items": 4,
+      "max_cart_total": 1000.00,
+      "currency": "USD"
+    },
+    {
+      "name": "headphones_under_50",
+      "description": "Search for headphones under $50, add up to 3 to cart, verify total under $120",
+      "search_query": "headphones",
+      "max_item_price": 150.00,
+      "max_items": 3,
+      "max_cart_total": 120.00,
+      "currency": "USD"
+    }
+  ]
+}
