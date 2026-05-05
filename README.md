@@ -145,7 +145,8 @@ During repeated automated runs, eBay may trigger CAPTCHA protection.
 - Add realistic delays
 
 👉 This is an external limitation of the website, not a framework issue.
-
+Note: Tests may fail due to eBay bot-detection (CAPTCHA).
+This is an external system limitation and not a framework defect.
 ---
 
 ## 📁 Project Structure
